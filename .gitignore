@@ -1,0 +1,6 @@
+/recon/
+/out/
+*.ec.bin
+*.rec
+__pycache__/
+.DS_Store
